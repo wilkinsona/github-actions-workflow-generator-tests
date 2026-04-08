@@ -1,0 +1,5 @@
+workflow:
+  generator:
+    branch: "main"
+    project: "github-actions-workflow-generator-tests"
+    generation: "1.0.x"
